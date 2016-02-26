@@ -2,4 +2,4 @@
 
 <p>Sensor Name: Sparkfun Luminosity Breakout Sensor</p>
 <p>Sensor ID: TSL2561</p>
-<p>Sensor Info: https://www.sparkfun.com/products/12055</p>
+<p>Sensor Info: [Source Page](https://www.sparkfun.com/products/12055)</p>
