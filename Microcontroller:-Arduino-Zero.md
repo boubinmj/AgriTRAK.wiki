@@ -5,4 +5,4 @@
    <li>32 Bit Arm Cortex Mo+</li>
    <li>20 I/0 Ports</li>
    <li>256kb of Flash Memory</li>
-   <li>32 bits of S-Ram</li></lu>
+   <li>32 bits of SRAM</li></lu>
