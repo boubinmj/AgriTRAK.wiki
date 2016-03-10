@@ -2,8 +2,14 @@
 
 <p>For my Midterm Chip Interface Project, I interfaced the Arduino Zero Micro Controller with two Sparkfun Sensors, the Vibile Spectrum Luminosity Sensor and the Soil Moisture Sensor.  I applied these sensors in order to create a module that uses 3 LEDs to display the "Happiness" of a plant base on the metrics collected from the two sensors.</p>
 
-<h3>Luminosity Sensor</h3>
+<h2>Luminosity Sensor</h2>
 <p>The Luminosity Sensor is a frame capture sensor that can measure the Luminous Flux per Square Meter (LUX) of ambient at one of 3 frame rates depending on the ambient lighting conditions.  This sensor uses serial communication in order to communicate with the Arduino Zero via SDA and SCL ports.</p>
 
 <h4>Advantages</h4>
-<p>This sensor has a library to aid developers.  The particular library that I was able to find allowed the developer to easily send a 16 bit word to the Arduino that evaluated to the Ambient LUX if converted into a decimal value.  This made it extremely easy for me to </p>
+<p>This sensor has a library to aid developers.  The particular library that I was able to find allowed the developer to easily send a 16 bit word to the Arduino that evaluated to the Ambient LUX if converted into a decimal value.  This made it extremely easy for me to use the data to accurately determine how comfortable the plant is in a given setting of ambient light.</p>
+
+<h4>Disadvantages</h4>
+<p>The library that I used for this chip was originally written for an AVR board, and because I am using the Arduino Zero, I had to make a few minor changes to the library in order to allow it to interface with the board correctly.</p>
+
+<h2>Soil Moisture Sensor</h2>
+
