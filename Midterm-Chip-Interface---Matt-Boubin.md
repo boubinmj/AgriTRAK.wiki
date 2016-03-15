@@ -24,5 +24,11 @@
 <h4>Disadvantages</h4>
 <p>This sensor returns an analog voltage signal when interfaced with a micro controller that is usually quantised to an 8 bit value.  This 8 bit value must be interpreted by the developer because it is not consistent with and standard unit of measurement</p>
 
-<h2>Micro Controller</h2>
+<h2>Micro Controller: Arduino Zero</h2>
+<p>This midterm project uses the new Arduino Zero.  This board is similar but different than the more commonly used Arduino Uno with which many developers are familiar</p>
 
+![Arduino Zero](https://www.arduino.cc/en/uploads/Main/Zero_Usb_Ports.jpg)
+
+<h4>Specs</h4>
+<lu>
+<li>32 Bit Core</li>
