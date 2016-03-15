@@ -14,6 +14,15 @@
 <p>The library that I used for this chip was originally written for an AVR board, and because I am using the Arduino Zero, I had to make a few minor changes to the library in order to allow it to interface with the board correctly.</p>
 
 <h2>Soil Moisture Sensor</h2>
-<p>The Soil Moisture Sensor is made by Sparkfun.  It uses the surface area of the two prongs to determine the level of moisture present when the prongs are covered with soil.
+<p>The Soil Moisture Sensor is made by Sparkfun.  It uses the surface area of the two prongs to determine the level of moisture present when the prongs are covered with soil.</p>
 
 ![Soil Moisture](https://cdn.sparkfun.com/assets/learn_tutorials/3/9/0/soilmoiosture.jpg)
+
+<h4>Advantages</h4>
+<p>The Soil Moisture Sensor is easy to interface with a micro controller, because it only uses three pins: Power, Ground, and a variable analog voltage output that indicates the moisture level of the soil.</p>
+
+<h4>Disadvantages</h4>
+<p>This sensor returns an analog voltage signal when interfaced with a micro controller that is usually quantised to an 8 bit value.  This 8 bit value must be interpreted by the developer because it is not consistent with and standard unit of measurement</p>
+
+<h2>Micro Controller</h2>
+
