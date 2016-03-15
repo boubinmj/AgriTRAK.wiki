@@ -36,3 +36,9 @@
 <li>256KB of Flash Memory</li>
 <li>32KB of SRAM</li>
 </lu>
+
+<h4>Advantages</h4>
+<p>The Arduino Zero uses two Micro USB ports to interface with a general purpose computer and power.  The Programming Port has access to an on-board debugger.  The serial port has the ability to access the SAM D21 Processor on the board directly without going through the depbugger</p>
+
+<h4>Disadvantages</h4>
+<p>The Arduino Uno is an onboard</p>
