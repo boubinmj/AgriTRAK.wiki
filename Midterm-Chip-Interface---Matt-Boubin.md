@@ -38,7 +38,7 @@
 </lu>
 
 <h4>Advantages</h4>
-<p>The Arduino Zero uses two Micro USB ports to interface with a general purpose computer and power.  The Programming Port has access to an on-board debugger.  The serial port has the ability to access the SAM D21 Processor on the board directly without going through the depbugger</p>
+<p>The Arduino Zero uses two Micro USB ports to interface with a general purpose computer and power.  The Programming Port has access to an on-board debugger.  The serial port has the ability to access the SAM D21 Processor on the board directly without going through the depbugger.</p>
 
 <h4>Disadvantages</h4>
-<p>The Arduino Uno is an onboard</p>
+<p>The Arduino Uno has an ARM Cortex Processor instead of an AVR Series processor, and this makes development outside of the arduino IDE and without the SAMD21 bootloader more difficult.</p>
