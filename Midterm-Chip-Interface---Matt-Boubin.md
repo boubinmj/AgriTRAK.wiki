@@ -5,6 +5,8 @@
 <h2>Luminosity Sensor</h2>
 <p>The Luminosity Sensor is a frame capture sensor that can measure the Luminous Flux per Square Meter (LUX) of ambient at one of 3 frame rates depending on the ambient lighting conditions.  This sensor uses serial communication in order to communicate with the Arduino Zero via SDA and SCL ports.</p>
 
+![Luminosity Sensor Image](https://cdn.sparkfun.com//assets/parts/8/6/4/4/12055-03.jpg)
+
 <h4>Advantages</h4>
 <p>This sensor has a library to aid developers.  The particular library that I was able to find allowed the developer to easily send a 16 bit word to the Arduino that evaluated to the Ambient LUX if converted into a decimal value.  This made it extremely easy for me to use the data to accurately determine how comfortable the plant is in a given setting of ambient light.</p>
 
