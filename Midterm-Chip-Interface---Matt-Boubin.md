@@ -42,3 +42,6 @@
 
 <h4>Disadvantages</h4>
 <p>The Arduino Uno has an ARM Cortex Processor instead of an AVR Series processor, and this makes development outside of the arduino IDE and without the SAMD21 bootloader more difficult.</p>
+
+<h2>Chip Interface</h2>
+<p>I interface the Arduino Zero and the Two Chips to create an module that determines the "Happiness" of a plant.  The environment is meant to have software that can be configured to express the preferences of a variety of plants.  In the particular software state that I have uploaded to the Midterm repository, the software is configured to a plant that prefers a desert environment.</p>
