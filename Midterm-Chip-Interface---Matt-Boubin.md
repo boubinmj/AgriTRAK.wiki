@@ -31,4 +31,8 @@
 
 <h4>Specs</h4>
 <lu>
-<li>32 Bit Core</li>
+<li>32 Bit ARM Core</li>
+<li>48MHz Clock Speed</li>
+<li>256KB of Flash Memory</li>
+<li>32KB of SRAM</li>
+</lu>
