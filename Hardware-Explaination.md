@@ -79,7 +79,7 @@ Actuator Name: 3 Band LED groLight
 
 ## Receiver Node
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTRAK_ReceiverNode.jpg)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/light.jpg)
 
 The receiver node is comprised of three main components: the Arduino Uno, the WRL-10532 RF Link Receiver, and the Adafruit HUZZAH ESP8266 wifi microcontroller.
 
