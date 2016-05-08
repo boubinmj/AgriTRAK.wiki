@@ -19,7 +19,7 @@ The Transmitter Node uses an Arduino Uno to support 4 sensors, 2 actuators and a
 
 <p>Sensor Name: UV Sensor Breakout</p>
 <p>Sensor ID: ML8511</p>
-<p>Sensor Info:</p> [Sparkfun Source Page](https://www.sparkfun.com/products/12705)
+<p>Sensor Info:</p> [Source Page](https://www.sparkfun.com/products/12705)
 
 
 ***
