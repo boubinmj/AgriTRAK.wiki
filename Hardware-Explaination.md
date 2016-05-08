@@ -53,6 +53,8 @@ Sensor Info:
 
 [Sparkfun Source Page](https://www.sparkfun.com/products/13322)
 
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/soil.jpg)
+
 ***
 
 ## Receiver Node
