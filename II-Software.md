@@ -1,4 +1,4 @@
-#II Transmitter Node
+# Transmitter Node
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTrak%20Control%20Flow%20-%20High%20Level.png)
 
