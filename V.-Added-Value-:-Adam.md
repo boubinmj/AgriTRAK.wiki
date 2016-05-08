@@ -6,13 +6,13 @@ I contributed the code that takes the readings from the temperature sensor and c
 
 ### Actuator Logic
 
-I wrote and implemented the actuator logic.
+I wrote and implemented the actuator logic for both the water pump and UV grow light.
 
 ## Receiver Node
 
 ### Serially Transmitting/Receiving Data
 
-I implemented the serial communication between the Arduino Uno and the ESP8266.
+I researched the best ways to transmit data between two microcontrollers and implemented the serial communication between the Arduino Uno and the ESP8266 using one long message split by special characters.
 
 ### WiFi Server
 
