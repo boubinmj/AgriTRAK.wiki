@@ -22,7 +22,8 @@ There are four variables associated with the UV light logic:
 * `int lightTimeCounter = 0;` - used to count what number cycle the light has been on for
 * `bool countLightTime = false;` - set to false to begin. Will be set to true if the light turns on. Signals that lightTimeCounter should begin increasing
 
-Within the 'void loop()', the following happens:
+Within the `void loop()`, the following happens:
+1. `if(uv < uvThreshold)` - this line checks to see if the UV reading is lower than the uvThreshold. If it is, `countLightTime` is set to true to signal that lightTimeCounter should begin counting and `growLightOn()` is called, turning the light on.
 
 ***
 
