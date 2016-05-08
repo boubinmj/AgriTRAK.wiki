@@ -16,4 +16,4 @@ I researched the best ways to transmit data between two microcontrollers and imp
 
 ### WiFi Server
 
-I wrote all of the ESP8266 server code from scratch using the library as reference.
+I wrote all of the ESP8266 server code from scratch. This included serially receiving the data and creating the server as well as formatting the information in a visually-appealing way.
