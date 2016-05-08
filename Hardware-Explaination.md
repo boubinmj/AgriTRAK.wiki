@@ -63,7 +63,7 @@ Sensor Info:
 
 Actuator Name: 6V Paristaltic Pump
 
-[Source Page][Sparkfun Source Page](https://www.sparkfun.com/products/13322)
+[Source Page](https://www.sparkfun.com/products/13322)
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/pump.jpg)
 
@@ -71,10 +71,15 @@ Actuator Name: 6V Paristaltic Pump
 
 Actuator Name: 3 Band LED groLight
 
-[Source Page][Source Page](http://www.amazon.com/TaoTronics-Miracle-Hydropoics-Greenhouse-Organic/dp/B00GNWK2XO/ref=sr_1_1?ie=UTF8&qid=1462732205&sr=8-1&keywords=3+band+led+gro+light)
+[Source Page](http://www.amazon.com/TaoTronics-Miracle-Hydropoics-Greenhouse-Organic/dp/B00GNWK2XO/ref=sr_1_1?ie=UTF8&qid=1462732205&sr=8-1&keywords=3+band+led+gro+light)
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/light.jpg)
 
+###Transmitter
+
+Transmitter Name: Sparkfun RF Link Transmitter
+
+[Source Page](http://www.kr4.us/rf-link-transmitter-434mhz.html?gclid=COmem96Py8wCFQ-raQodZMoKcQ)
 ***
 
 ## Receiver Node
