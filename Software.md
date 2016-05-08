@@ -62,10 +62,26 @@ The Receiver Node is comprised of two completely independent programs: one on th
 
 ### Serially Transmitting Data
 
-*Adam - description here*
+Serially transmitting data is a fairly straightforward process. By using the function `Serial.println("Message")`, whatever is inside of the quotation marks will be serially transmitted at a baud rate specified in the setup loop. In this case, we used a baud rate of 9600. 
+
+In order to transmit data from four sensors in one message, we concatenated one string, called `String transmission` with all of the necessary data and broke it up with the symbol, $. 
+
+We then used the following line: `Serial.println(transmission);`
 
 ## ESP8266
 ### Serially Receiving Data
+
+In order to receive the data in the format it was sent, the baud rate of the ESP8266 must be the same as the Uno. We then created four strings called serialReading, serialReading2, etc. 
+
+To break up the concatenated string that was sent, we used the function `Serial.readStringUntil('$')`. This function reads until it sees the character specified. This function after checking for incoming transmissions using the function `Serial.available()`. In order to save all four strings, the following code was used:
+`* int incoming = Serial.available();`
+`* if(incoming>0){`
+`*  serialReading = Serial.readStringUntil('$');`
+`*         serialReading2 = Serial.readStringUntil('$');`
+`*         serialReading3 = Serial.readStringUntil('$');`
+`*         serialReading4 = Serial.readStringUntil('$');`
+`*     } `
+
 
 ### Creating Web Server and Displaying AgriTRAK data
 
