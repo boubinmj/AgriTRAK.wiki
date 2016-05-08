@@ -17,7 +17,7 @@ Each sensor is interfaced with the ATMega328p using the Arduino Uno.  Each has a
 
 ###Temperature Sensor
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readTemp.png)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/temp.png)
 
 ###Soil Moisture Sensor
 
