@@ -1,1 +1,22 @@
-<h2>Hardware</h2>
+## Transmitter Node
+
+
+
+
+
+***
+
+## Receiver Node
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTRAK_ReceiverNode.jpg)
+
+The receiver node is comprised of three main components: the Arduino Uno, the WRL-10532 RF Link Receiver, and the Adafruit HUZZAH ESP8266 wifi microcontroller.
+
+The RF Receiver has one transmission pin on both sets of four pins. We used only the left side of the receiver for our purposes. The leftmost pin goes to ground, the second leftmost pin goes to digital pin 11 of the Arduino (green wire), and the rightmost pin goes to V+. On the right side of the receiver, the rightmost pin goes to V+ and the two middle pins go to ground.
+
+The ESP8266 wifi microcontroller is programmed independently of the Arduino Uno using a console cable, as shown below.
+![](https://cdn-learn.adafruit.com/assets/assets/000/024/784/small360/adafruit_products_console.jpg?1429906770)
+
+The console cable is wired as follows: black wire to ground, red wire to V+, white wire to TX, and green wire to RX.
+
+The ESP8266 communicates with the Uno via serial communication. As a result, the RX pin (receive data) of the ESP8266 is connected to the TX pin (transmit data) of the Uno (purple wire). Note: the ESP8266 must also share common ground with the Uno in order to properly serially transmit data.
