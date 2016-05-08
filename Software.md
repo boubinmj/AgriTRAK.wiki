@@ -9,20 +9,29 @@ Each sensor is interfaced with the ATMega328p using the Arduino Uno.  Each has a
 
 ###Luminosity Sensor
 
+The Luminosity Sensor uses a chip specific library to interface with the ATMega.  The library is simply named after the chip.  AgriTRAK creates a TSL256x object instantiated as tsl in the code.  In the code snippet below, you can see the setup of the tsl object.  The object requires the users to select a frame rate and an intensity level.  
+
+In order to communicate metrics to the ATMega, the chip uses I2C communication, and it connected easily to the SCL and SDA Analog ports on the Arduino Uno board.
+
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/tsl.PNG)
 
 ###UV Sensor
+
+The UV sensor contains an included library function that outputs a UV value to the user.  This function is called mapFloat.  However, in order to access the true UV Intensity with accuracy, the program must also compare the output of this function to a reference 3.3V value.  The readUv() function shown below implements this comparison.
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readUv.PNG)
 
 ###Temperature Sensor
 
+The temperature sensor uses the OneWire library to communicate with the ATMega.  Below is the getTemp() method that is used by AgriTRAK to calculate the temperature in Celcius.  This method is based on a method that was provided as sample code for the temperature sensor.
+
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/temp.PNG)
 
 ###Soil Moisture Sensor
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readSoil.PNG)
+The soil Moisture sensor acts as a simple variable resistor.  The sensor has a very high resistance when the amount of moisture is low, and the sensor has a higher resistance (and therefore a lower voltage output) when the soil moisture increases.
 
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readSoil.PNG)
 
 ## Transmitting Data
 
