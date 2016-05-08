@@ -8,4 +8,8 @@ The Organic Confluences 2016 Summit projects that between 92 and 94 percent of f
 
 ###New Ideas
 
-In recent years, many of the problems that I have discussed thus far have been brought to light in the United States, and many people in the US are pushing for more sustainable solutions.  
+In recent years, many of the problems that I have discussed thus far have been brought to light in the United States, and many people in the US are pushing for more sustainable solutions.  There are many ideas that have been thrown into the mix, but the primary gist of these says that farming should become more of a local operation as opposed to an industry dominated by large corporations.  This localization of farming has manifested itself in community supported agriculture (CSA) and farmer's markets.  It is extremely difficult to start a CSA or local farm and turn a profit in even the first two or even three harvests because of the steep learning curve of farming and the barriers to enter the market due to the number of large corporations that one must be able to compete with.
+
+###Why AgriTRAK?
+
+AgriTRAK can provide those new to farming with the labor reduction and farm metrics they need to be successful in a local farming environment.  AgriTRAK's irrigation and lighting actuators can support any small farm indoors or outside, while reducing the cost of labor to the farm owner.  In addition to this, AgriTRAK offers owners a user dashboard supporting metrics that aim to help provide farmers with insight as to what their farming environment is experiencing.
