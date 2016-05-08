@@ -85,4 +85,8 @@ To break up the concatenated string that was sent, we used the function `Serial.
 
 ### Creating Web Server and Displaying AgriTRAK data
 
-*Adam - description here*
+In order to create a web server with the ESP8266, we made use of the `ESP8266WiFi`library. A few useful functions are as follows:
+* `WiFiServer server()` - creates a wifi server object
+* `WiFi.mode(WIFI_AP);` - sets WiFi mode as server
+* `WiFi.softAP('Name', 'Password');` - creates server with specified name and password
+* `server.begin();`
