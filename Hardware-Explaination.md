@@ -41,7 +41,7 @@ Sensor Info:
 
  [Sparkfun Source Page](https://www.sparkfun.com/products/11050)
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/TempSense.jpg)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/TempSensor.jpg)
 
 ###Sensor 4: Soil Moisture Sensor
 
