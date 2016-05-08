@@ -1,19 +1,19 @@
-# Sensor Node
+## Sensor Node
 
-## Temperature Sensor
+### Temperature Sensor
 
 I contributed the code that takes the readings from the temperature sensor and converts the array of chars to a float value in degrees Celsius. 
 
-## Actuator Logic
+### Actuator Logic
 
 I wrote and implemented the actuator logic.
 
-# Receiver Node
+## Receiver Node
 
-## Serially Transmitting/Receiving Data
+### Serially Transmitting/Receiving Data
 
 I researched the best ways to transmit data between two microcontrollers and implemented the serial communication between the Arduino Uno and the ESP8266.
 
-## WiFi Server
+### WiFi Server
 
 I wrote all of the ESP8266 server code from scratch using the library as reference.
