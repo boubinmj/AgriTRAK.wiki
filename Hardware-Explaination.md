@@ -5,9 +5,9 @@
 
 The Transmitter Node uses an Arduino Uno to support 4 sensors, 2 actuators and a transmitter.  
 
-<h2>Sensors</h2>
+###Sensors
 
-<h3>SENSOR 1: VISUAL SPECTRUM SENSOR</h3>
+####SENSOR 1: VISUAL SPECTRUM SENSOR</h3>
 
 <p>Sensor Name: Sparkfun Luminosity Breakout Sensor</p>
 <p>Sensor ID: TSL2561</p>
@@ -15,7 +15,11 @@ The Transmitter Node uses an Arduino Uno to support 4 sensors, 2 actuators and a
 
 ![Luminosity Sensor Image](https://cdn.sparkfun.com//assets/parts/8/6/4/4/12055-03.jpg)
 
+###Sensor 2: UV Light Sensor
 
+<p>Sensor Name: UV Sensor Breakout</p>
+<p>Sensor ID: ML8511</p>
+<p>Sensor Info:</p> [Sparkfun Source Page](https://www.sparkfun.com/products/12705)
 
 
 ***
