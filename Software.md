@@ -9,7 +9,7 @@ Each sensor is interfaced with the ATMega328p using the Arduino Uno.  Each has a
 
 ###Luminosity Sensor
 
-
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/tsl.png)
 
 ###UV Sensor
 
