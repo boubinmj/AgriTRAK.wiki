@@ -43,3 +43,5 @@ This increases the lightTimeCounter only if countLightTime is true. The only way
 ***
 
 # Receiver Node
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Receiver%20Control%20Flow.png)
