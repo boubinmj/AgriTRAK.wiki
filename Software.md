@@ -89,4 +89,8 @@ In order to create a web server with the ESP8266, we made use of the `ESP8266WiF
 * `WiFiServer server()` - creates a wifi server object
 * `WiFi.mode(WIFI_AP);` - sets WiFi mode as server
 * `WiFi.softAP('Name', 'Password');` - creates server with specified name and password
-* `server.begin();`
+* `server.begin();` - starts the WiFiServer object created 
+* `WiFiClient client = server.available();` - creates WiFiClient object that attempts to connect to the server
+* `client.print(String);` - prints String to the WiFiClient object. This is how you populate the web page with information
+
+We used a page variable, called `String s`, that was repeatedly concatenated with all the information necessary for a webpage. This means that it was concatenated with HTML and CSS information to style the web page, as well as the `serialReading` String variables to display the necessary data.
