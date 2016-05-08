@@ -29,6 +29,8 @@ Sensor Info:
 
  [Source Page](https://www.sparkfun.com/products/12705)
 
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/uv.png)
+
 ###Sensor 3: Water Temperature Sensor
 
 Sensor Name: Sparkfun - Temperature Sensor - Waterproof
