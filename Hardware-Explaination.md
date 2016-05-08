@@ -19,7 +19,7 @@ Sensor Info:
 
 ![Luminosity Sensor Image](https://cdn.sparkfun.com//assets/parts/8/6/4/4/12055-03.jpg)
 
-###Sensor 2: UV Light Sensor
+####Sensor 2: UV Light Sensor
 
 Sensor Name: UV Sensor Breakout
 
@@ -31,7 +31,7 @@ Sensor Info:
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/uv.jpg)
 
-###Sensor 3: Water Temperature Sensor
+####Sensor 3: Water Temperature Sensor
 
 Sensor Name: Sparkfun - Temperature Sensor - Waterproof
 
@@ -43,7 +43,7 @@ Sensor Info:
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/TempSensor.jpg)
 
-###Sensor 4: Soil Moisture Sensor
+####Sensor 4: Soil Moisture Sensor
 
 Sensor Name: Sparkfun Soil Moisture Sensor
 
@@ -54,6 +54,26 @@ Sensor Info:
 [Sparkfun Source Page](https://www.sparkfun.com/products/13322)
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Soil.jpg)
+
+
+
+###Actuators
+
+####Actuator 1: Pump
+
+Actuator Name: 6V Paristaltic Pump
+
+[Source Page][Sparkfun Source Page](https://www.sparkfun.com/products/13322)
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/pump.jpg)
+
+####Actuator 2: Light
+
+Actuator Name: 3 Band LED groLight
+
+[Source Page][Source Page](http://www.amazon.com/TaoTronics-Miracle-Hydropoics-Greenhouse-Organic/dp/B00GNWK2XO/ref=sr_1_1?ie=UTF8&qid=1462732205&sr=8-1&keywords=3+band+led+gro+light)
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/pump.jpg)
 
 ***
 
