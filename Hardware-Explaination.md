@@ -39,6 +39,16 @@ Sensor Info:
 
  [Sparkfun Source Page](https://www.sparkfun.com/products/11050)
 
+###Sensor 4: Soil Moisture Sensor
+
+Sensor Name: Sparkfun Soil Moisture Sensor
+
+Sensor ID: SEN - 13322
+
+Sensor Info: 
+
+[Sparkfun Source Page](https://www.sparkfun.com/products/13322)
+
 ***
 
 ## Receiver Node
