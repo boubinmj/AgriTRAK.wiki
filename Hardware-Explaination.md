@@ -29,7 +29,7 @@ Sensor Info:
 
  [Source Page](https://www.sparkfun.com/products/12705)
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/uv.png)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/uv.jpg)
 
 ###Sensor 3: Water Temperature Sensor
 
