@@ -5,7 +5,17 @@
 
 ## Receiving Data from Sensors
 
-*Matt - description here*
+Each sensor is interfaced with the ATMega328p using the Arduino Uno.  Each has a unique chip interface.
+
+###Luminosity Sensor
+
+
+
+###UV Sensor
+
+###Temperature Sensor
+
+###Soil Moisture Senosr
 
 ## Transmitting Data
 
