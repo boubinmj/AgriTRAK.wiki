@@ -35,7 +35,9 @@ The soil Moisture sensor acts as a simple variable resistor.  The sensor has a v
 
 ## Transmitting Data
 
-*Matt - description here*
+Sensor Data is Transmitted from the RF Link transmitter using a protocol that looks like:
+
+| 'x' |  '/' | soil moisture value |  '/' | temperature value |  '/' | UV Intensity Value |  '/' | Visible Spectrum Intensity |  '/' | Infrared Intensity |  '/' | '0' |
 
 ## Actuator Logic
 
