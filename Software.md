@@ -39,7 +39,7 @@ Sensor Data is Transmitted from the RF Link transmitter using a protocol that lo
 
 | 'x' |  '/' | soil moisture value |  '/' | temperature value |  '/' | UV Intensity Value |  '/' | Visible Spectrum Intensity |  '/' | Infrared Intensity |  '/' | '0' |
 
-## Actuator Logic
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Transmission.PNG)
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTrak%20Actuator%20Logic.png)
 
