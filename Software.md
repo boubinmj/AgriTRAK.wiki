@@ -90,6 +90,12 @@ The Receiver Node is comprised of two completely independent programs: one on th
 ## Arduino Uno
 ### Receiving Data
 
+Below the decode() method can be seen.  This method decodes the message that has been received by the RF receiver on the receiver node.  The receiver takes in the data in the form:
+
+| 'x' |  '/' | soil moisture value |  '/' | temperature value |  '/' | UV Intensity Value |  '/' | Visible Spectrum Intensity |  '/' | Infrared Intensity |  '/' | '0' |
+
+The decode method parses through the data which is deliver as a char*.  It uses the strtok method with '/' as the deliminator to separate each char of sensor data from the other.  The loop seen below stores each parsed char* into a cell of a char** so that each char* is stored independently.  Then the method uses the atoi function to cast the char values to their integer values (not ASCII).  The integers are then stored into global variables that do not need to be returned.
+
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Decode1.PNG)
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Decode2.PNG)
 
