@@ -18,9 +18,11 @@ The functions for the UV light and water pump are written the same way, but we w
 
 There are four variables associated with the UV light logic: 
 * `int uvThreshold` - the UV threshold for which, if the sensor reading falls below this value, the UV light will turn on
-*` int lightOnTime` - how many cycles of void loop() the light will stay on for. Each cycle is approximately 2 seconds.
+* `int lightOnTime` - how many cycles of `void loop()` the light will stay on for. Each cycle is approximately 2 seconds.
 * `int lightTimeCounter = 0;` - used to count what number cycle the light has been on for
 * `bool countLightTime = false;` - set to false to begin. Will be set to true if the light turns on. Signals that lightTimeCounter should begin increasing
+
+Within the 'void loop()', the following happens:
 
 ***
 
