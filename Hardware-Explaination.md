@@ -3,7 +3,9 @@
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTRAK_TransmitterNode.png)
 
 
-transmitter schematic and info goes here
+The Transmitter Node uses an Arduino Uno to support 4 sensors, 2 actuators and a transmitter.  
+
+
 
 
 ***
