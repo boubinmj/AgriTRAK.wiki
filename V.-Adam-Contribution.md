@@ -12,7 +12,7 @@ I wrote and implemented the actuator logic.
 
 ### Serially Transmitting/Receiving Data
 
-I researched the best ways to transmit data between two microcontrollers and implemented the serial communication between the Arduino Uno and the ESP8266.
+I implemented the serial communication between the Arduino Uno and the ESP8266.
 
 ### WiFi Server
 
