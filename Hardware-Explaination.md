@@ -80,6 +80,8 @@ Actuator Name: 3 Band LED groLight
 Transmitter Name: Sparkfun RF Link Transmitter
 
 [Source Page](http://www.kr4.us/rf-link-transmitter-434mhz.html?gclid=COmem96Py8wCFQ-raQodZMoKcQ)
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/RF_Transmitter.jpg)
 ***
 
 ## Receiver Node
