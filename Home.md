@@ -22,3 +22,9 @@ Below is a block diagram of the entire AgriTRAK system.
 
 
 ## How does AgriTRAK solve its goals?
+
+Below is a block diagram of the entire AgriTRAK system.
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTrak%20Block%20Diagram.png)
+
+*description of block diagram*
