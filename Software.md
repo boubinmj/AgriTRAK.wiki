@@ -3,6 +3,13 @@
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTrak%20Control%20Flow%20-%20High%20Level.png)
 
 
+## Receiving Data from Sensors
+
+*Matt - description here*
+
+## Transmitting Data
+
+*Matt - description here*
 
 ## Actuator Logic
 
@@ -45,3 +52,15 @@ This increases the lightTimeCounter only if countLightTime is true. The only way
 # Receiver Node
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Receiver%20Control%20Flow.png)
+
+## Receiving Data
+
+*Matt - description here*
+
+## Serially Transmitting/Receiving Data
+
+*Adam - description here*
+
+## Creating Web Server and Displaying AgriTRAK data
+
+*Adam - description here*
