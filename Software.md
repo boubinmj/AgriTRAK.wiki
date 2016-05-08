@@ -39,6 +39,10 @@ Sensor Data is Transmitted from the RF Link transmitter using a protocol that lo
 
 | 'x' |  '/' | soil moisture value |  '/' | temperature value |  '/' | UV Intensity Value |  '/' | Visible Spectrum Intensity |  '/' | Infrared Intensity |  '/' | '0' |
 
+This data is all added to a string and the converted to a char* so that it can be transmitted using the VirtualWire Library.  This process of combining all data in to one message can be seen in the method called messageBlock(). 
+
+The transmit() method then uses the VirtualWire Library to transmit the message using the default TX pin that is used by the library.  This code can be seen below. 
+
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Transmission.PNG)
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTrak%20Actuator%20Logic.png)
