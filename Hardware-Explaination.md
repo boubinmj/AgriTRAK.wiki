@@ -100,7 +100,7 @@ The console cable is wired as follows: black wire to ground, red wire to V+, whi
 
 The ESP8266 communicates with the Uno via serial communication. As a result, the RX pin (receive data) of the ESP8266 is connected to the TX pin (transmit data) of the Uno (purple wire). Note: the ESP8266 must also share common ground with the Uno in order to properly serially transmit data.
 
-## ESP8266
+### ESP8266
 ![](https://cdn-learn.adafruit.com/assets/assets/000/024/794/medium640/adafruit_products_2471_top_180rotated_ORIG.jpg?1429909187)
 
 For more information, see: https://www.adafruit.com/product/2471
