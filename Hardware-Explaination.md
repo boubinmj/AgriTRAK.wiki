@@ -1,5 +1,7 @@
 ## Transmitter Node
 
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTRAK_TransmitterNode.jpg)
+
 
 transmitter schematic and info goes here
 
