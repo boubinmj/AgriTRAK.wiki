@@ -15,6 +15,7 @@ The receiver node is comprised of three main components: the Arduino Uno, the WR
 The RF Receiver has one transmission pin on both sets of four pins. We used only the left side of the receiver for our purposes. The leftmost pin goes to ground, the second leftmost pin goes to digital pin 11 of the Arduino (green wire), and the rightmost pin goes to V+. On the right side of the receiver, the rightmost pin goes to V+ and the two middle pins go to ground.
 
 The ESP8266 wifi microcontroller is programmed independently of the Arduino Uno using a console cable, as shown below.
+
 ![](https://cdn-learn.adafruit.com/assets/assets/000/024/784/small360/adafruit_products_console.jpg?1429906770)
 
 The console cable is wired as follows: black wire to ground, red wire to V+, white wire to TX, and green wire to RX.
