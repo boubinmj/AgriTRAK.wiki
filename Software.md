@@ -55,14 +55,18 @@ This increases the lightTimeCounter only if countLightTime is true. The only way
 
 The Receiver Node is comprised of two completely independent programs: one on the Arduino Uno and one on the ESP8266 wifi microcontroller. The Arduino Uno is responsible for receiving the data wirelessly transmitted from the transmitter node and serially transmitting this data to the ESP8266. The ESP8266 is responsible for serially receiving the data and creating a web server with this data.
 
-## Receiving Data
+## Arduino Uno
+### Receiving Data
 
 *Matt - description here*
 
-## Serially Transmitting/Receiving Data
+### Serially Transmitting Data
 
 *Adam - description here*
 
-## Creating Web Server and Displaying AgriTRAK data
+## ESP8266
+### Serially Receiving Data
+
+### Creating Web Server and Displaying AgriTRAK data
 
 *Adam - description here*
