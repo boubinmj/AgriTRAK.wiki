@@ -22,4 +22,12 @@ Below is a block diagram of the entire AgriTRAK system.
 
 ![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/AgriTrak%20Block%20Diagram.png)
 
-*description of block diagram*
+AgriTRAK has two main parts.  A Data Collection/Transmitter Node and a User Display/Receiver Node.  Lets take a look at each one.
+
+###Data Collection and Transmitter Node
+
+This node is powered by an ATMega328p that supports 4 sensors, 2 actuators, and a transmitter.  The node collects information about the plant or environment, and it then uses this information to control an irrigation and lighting system that supports the plant or environment.  In addition to physically taking care of the plant, the system also transmits the sensor data to another node so that it can be processed and displayed to users for their own knowledge.
+
+###Display and Receiver Node
+
+This node is also powered by and ATMega 328p, and it supports one receiver module, and a wifi module which runs a web server locally. The node first receives data from the transmitter node.  It converts this data into correct units, and uses the wifi module to display the information to users.  The data is supported on a wifi network called "AgriTRAK" that users can connect to with any phone, computer, or tablet.
