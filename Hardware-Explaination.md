@@ -73,7 +73,7 @@ Actuator Name: 3 Band LED groLight
 
 [Source Page][Source Page](http://www.amazon.com/TaoTronics-Miracle-Hydropoics-Greenhouse-Organic/dp/B00GNWK2XO/ref=sr_1_1?ie=UTF8&qid=1462732205&sr=8-1&keywords=3+band+led+gro+light)
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/pump.jpg)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/light.jpg)
 
 ***
 
