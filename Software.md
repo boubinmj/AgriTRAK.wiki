@@ -9,13 +9,20 @@ Each sensor is interfaced with the ATMega328p using the Arduino Uno.  Each has a
 
 ###Luminosity Sensor
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/tsl.png)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/tsl.jpg)
 
 ###UV Sensor
 
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readUv.jpg)
+
 ###Temperature Sensor
 
-###Soil Moisture Senosr
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readTemp.jpg)
+
+###Soil Moisture Sensor
+
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/readSoil.jpg)
+
 
 ## Transmitting Data
 
