@@ -90,7 +90,8 @@ The Receiver Node is comprised of two completely independent programs: one on th
 ## Arduino Uno
 ### Receiving Data
 
-*Matt - description here*
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Decode1.PNG)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Decode2.PNG)
 
 ### Serially Transmitting Data
 
