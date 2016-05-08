@@ -53,7 +53,7 @@ Sensor Info:
 
 [Sparkfun Source Page](https://www.sparkfun.com/products/13322)
 
-![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/soil.jpg)
+![](https://github.com/boubinmj/AgriTRAK/blob/master/Images/Soil.jpg)
 
 ***
 
