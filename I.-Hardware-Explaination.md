@@ -7,13 +7,17 @@ The Transmitter Node uses an Arduino Uno to support 4 sensors, 2 actuators and a
 
 ###Sensors
 
-####SENSOR 1: VISUAL SPECTRUM SENSOR
+All Four of these sensors are used to collect metrics from the cactus that is currently supported by AgriTRAK.
+
+####SENSOR 1: LUMINOSITY SENSOR
 
 Sensor Name: Sparkfun Luminosity Breakout Sensor
 
 Sensor ID: TSL2561
 
 Sensor Info: 
+
+The Luminosity Sensor uses I2C communication to interface with the Arduino Uno.  The data collected from this sensor is used to control the lighting system, and it is transmitted to the receiver node. 
 
 [Source Page](https://www.sparkfun.com/products/12055)
 
@@ -24,6 +28,8 @@ Sensor Info:
 Sensor Name: UV Sensor Breakout
 
 Sensor ID: ML8511
+
+This sensor uses a library method to calculate the ambient ultraviolet intensity.  AgriTRAK also has included a method that ensures that the sensor output is converted into the proper units.
 
 Sensor Info:
 
@@ -37,6 +43,8 @@ Sensor Name: Sparkfun - Temperature Sensor - Waterproof
 
 Sensor ID: DS18B20
 
+The water temperature sensor uses the oneWire library to interface with the Arduino Uno.  The temperature data is transmitted to the receiver node. 
+
 Sensor Info:
 
  [Sparkfun Source Page](https://www.sparkfun.com/products/11050)
@@ -46,6 +54,8 @@ Sensor Info:
 ####Sensor 4: Soil Moisture Sensor
 
 Sensor Name: Sparkfun Soil Moisture Sensor
+
+The soil moisture sensor acts as a variable resistor.  As the soil moisture increases, the resistance of the sensor decreases.  This causes the voltage to increase as soil moisture increases.  The data from this sensor is used to control the irrigation system, and it is also transmitted to the receiver node.
 
 Sensor ID: SEN - 13322
 
